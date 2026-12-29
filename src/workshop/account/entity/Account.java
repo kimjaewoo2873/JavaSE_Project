@@ -5,9 +5,19 @@ public class Account {
 	private String acctId; // 계좌 번호
 	private int balance; // 잔액
 	
+	// 기본 생성자
 	public Account() { 
 		System.out.println(this.getClass().getName() + " 기본생성자 호출");
 	}
+	
+	//생성자 중복 정의 (overloaded constructor)
+	public Account(String custId, String acctId, int balance) {
+		this.custId = custId;
+		this.acctId = acctId;
+		this.balance = balance;
+	}
+
+	
 	
 	// getter, setter
 	public String getCustId() {
