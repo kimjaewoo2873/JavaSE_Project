@@ -27,6 +27,11 @@ public class AccountTest {
 		// toString() 메서드 호출
 		// workshop.account.entity.Account@2a139a55 결과가 출력되면
 		// 부모 클래스 Object의 toString() 메서드가 호출된 것임
+		// Account [custId=A2100, acctId=221-22-4577, balance=10000]
+		// Account의 toString() 메서드가 호출된 것임
+		
+		// withdraw() 호출
+		account2.withdraw(20000);
 		System.out.println(account2);
 	}
 }
