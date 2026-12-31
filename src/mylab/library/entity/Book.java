@@ -5,7 +5,7 @@ public class Book {
 	private String author;   // 저자
 	private String isbn;    // ISBN
 	private int publishYear;  // 출판년도
-	private boolean isAvailable = true;   // 대출상태
+	private boolean isAvailable = true;   // 대출 가능 상태: true , 불능 상태: false
 	
 	public Book() {
 		
@@ -57,4 +57,31 @@ public class Book {
 	public boolean getIsAvailable() {
 		return isAvailable;
 	}
+	
+	public boolean checkOut() { // 중복 대출 방지 & 상태 변
+		if(this.isAvailable == true)  {// 대출 가능 상태 확
+			this.isAvailable = false; // 대출 후, 대출 불가능 상태로 바꿈  
+			return true;
+		}
+		else {          // 대출 불가능 상태  
+			return false;
+		}
+	}
+	
+	public void returnBook() { 
+		this.isAvailable = true;   // 도서 대출 가능하게 바
+	}
+	
+	public String toString() {
+		String available = "";
+		if(this.isAvailable == true)
+			available = "가능";
+		else 
+			available = "대출 중";
+		
+		return "책 제목: " + this.title + "\t저자: " + this.author + "\tISBN: " 
+				+ this.isbn + "\t출판년도: " + this.publishYear + "\t대출 가능 여부: " 
+				+ available;
+	}
 }
+
