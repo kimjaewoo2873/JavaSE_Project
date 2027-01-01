@@ -13,6 +13,7 @@ public class Bank {
 	public Bank() {
 		accounts = new ArrayList<>();
 		nextAccountNumber = 1000;
+		System.out.println("=== 계좌 생성 ===");
 	}
 	
 	// 저축 계좌 생성 
