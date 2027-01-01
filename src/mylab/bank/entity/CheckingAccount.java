@@ -25,6 +25,6 @@ public class CheckingAccount extends Account{
 	
 	@Override
 	public String toString() { 
-		return super.toString() +", 출금한도: " + withdrawalLimit + "";
+		return super.toString() +", 출금 한도: " + withdrawalLimit + "원";
 	}
 }
